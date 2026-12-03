@@ -1,0 +1,10 @@
+{
+  "name": "صانع السيرة الذاتية الاحترافي - المهندس محمد سليم القاق",
+  "short_name": "صانع CV",
+  "description": "تطبيق إنشاء السيرة الذاتية الاحترافية وتحويلها مباشرة إلى PDF - تطوير المهندس السوري محمد سليم القاق",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait"
+}
